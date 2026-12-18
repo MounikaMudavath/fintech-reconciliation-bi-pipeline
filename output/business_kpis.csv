@@ -1,0 +1,9 @@
+metric,value
+Total Transactions,100000.0
+Valid Reconciled Transactions,53899.0
+Failed Transactions,5098.0
+Restricted Account Transactions,43188.0
+Duplicate Source Records,0.0
+Unregistered User Transactions,0.0
+Missing FX Transactions,0.0
+Reconciliation Success Rate,53.9

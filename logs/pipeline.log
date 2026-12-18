@@ -1,0 +1,38 @@
+2026-12-15 10:40:00,049 | INFO | fintech_pipeline | =================================================================
+2026-12-15 10:40:00,050 | INFO | fintech_pipeline | STARTING FINTECH RECONCILIATION PIPELINE
+2026-12-15 10:40:00,051 | INFO | fintech_pipeline | =================================================================
+2026-12-15 10:40:00,052 | INFO | fintech_pipeline | All source files successfully validated.
+2026-12-15 10:40:00,052 | INFO | fintech_pipeline | Extracting user data from SQLite.
+2026-12-15 10:40:00,305 | INFO | fintech_pipeline | Extracted 47464 valid user-history records.
+2026-12-15 10:40:00,305 | INFO | fintech_pipeline | Loading EUR/USD exchange-rate data.
+2026-12-15 10:40:00,349 | INFO | fintech_pipeline | FX records: 365 | Imputed: 104 | Unresolved: 0
+2026-12-15 10:40:00,357 | INFO | fintech_pipeline | Starting server-log parsing.
+2026-12-15 10:40:45,354 | INFO | fintech_pipeline | Parsed 100000 valid records in 44.782 seconds.
+2026-12-15 10:40:45,354 | INFO | fintech_pipeline | Rejected 0 malformed log records.
+2026-12-15 10:40:45,395 | INFO | fintech_pipeline | Running transaction data-quality checks.
+2026-12-15 10:40:45,503 | INFO | fintech_pipeline | Valid transactions: 100000 | Rejected transactions: 0
+2026-12-15 10:40:45,504 | INFO | fintech_pipeline | Initializing PostgreSQL fintech schema.
+2026-12-15 10:40:46,209 | INFO | fintech_pipeline | Loading source data into PostgreSQL.
+2026-12-15 10:40:58,893 | INFO | fintech_pipeline | PostgreSQL staging and source-table refresh completed.
+2026-12-15 10:40:58,894 | INFO | fintech_pipeline | Creating PostgreSQL reconciliation view.
+2026-12-15 10:40:58,971 | INFO | fintech_pipeline | Reconciliation view created successfully.
+2026-12-15 10:40:58,973 | INFO | fintech_pipeline | Extracting reconciliation results.
+2026-12-15 10:41:04,458 | INFO | fintech_pipeline | Retrieved 100000 reconciliation records.
+2026-12-15 10:41:04,459 | INFO | fintech_pipeline | Calculating reconciliation KPIs.
+2026-12-15 10:41:04,683 | INFO | fintech_pipeline | Exporting business intelligence datasets.
+2026-12-15 10:41:06,154 | INFO | fintech_pipeline | Exported 100000 records to C:\Users\Dell\OneDrive\Desktop\prep\project1\output\reconciled_transactions_bi.csv
+2026-12-15 10:41:06,158 | INFO | fintech_pipeline | Exported 3 records to C:\Users\Dell\OneDrive\Desktop\prep\project1\output\reconciliation_summary.csv
+2026-12-15 10:41:06,162 | INFO | fintech_pipeline | Exported 8 records to C:\Users\Dell\OneDrive\Desktop\prep\project1\output\business_kpis.csv
+2026-12-15 10:41:06,171 | INFO | fintech_pipeline | Exported 365 records to C:\Users\Dell\OneDrive\Desktop\prep\project1\output\daily_transaction_report.csv
+2026-12-15 10:41:06,178 | INFO | fintech_pipeline | Exported 0 records to C:\Users\Dell\OneDrive\Desktop\prep\project1\output\rejected_records.csv
+2026-12-15 10:41:06,178 | INFO | fintech_pipeline | =================================================================
+2026-12-15 10:41:06,178 | INFO | fintech_pipeline | FINTECH RECONCILIATION PIPELINE COMPLETED
+2026-12-15 10:41:06,178 | INFO | fintech_pipeline | User-history records: 47464
+2026-12-15 10:41:06,178 | INFO | fintech_pipeline | FX calendar records: 365
+2026-12-15 10:41:06,179 | INFO | fintech_pipeline | Parsed valid log records: 100000
+2026-12-15 10:41:06,179 | INFO | fintech_pipeline | Validated transactions: 100000
+2026-12-15 10:41:06,179 | INFO | fintech_pipeline | Rejected records: 0
+2026-12-15 10:41:06,179 | INFO | fintech_pipeline | Reconciliation records: 100000
+2026-12-15 10:41:06,179 | INFO | fintech_pipeline | Parsing duration: 44.782 seconds
+2026-12-15 10:41:06,179 | INFO | fintech_pipeline | Total execution duration: 66.128 seconds
+2026-12-15 10:41:06,180 | INFO | fintech_pipeline | =================================================================
