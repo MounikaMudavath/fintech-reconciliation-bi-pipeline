@@ -1,5 +1,0 @@
-customer_segment,customers,avg_recency_days,avg_frequency,total_revenue,customer_share_pct,revenue_share_pct
-Champions,1249,57.9,10.14,1897450.4,28.73,54.09
-Loyal Customers,805,121.0,5.28,595157.65,18.51,16.97
-Occasional / Low-Value,1674,227.5,2.75,566132.3,38.5,16.14
-High-Risk Inactive (Churn Risk),620,263.7,3.94,449298.9,14.26,12.81
